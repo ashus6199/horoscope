@@ -1,16 +1,6 @@
 {
   "sagittarius": [
     {
-      "date": "2026-11-19",
-      "power_focus": "Creative expression",
-      "power_color": "Amber",
-      "sharp_do": "Channel your feelings into art.",
-      "sharp_dont": "Avoid overthinking your ideas.",
-      "spoken_sharp_line": "Finding an outlet for your emotions will feel more fulfilling than getting stuck in analysis.",
-      "reflection_question": "What creative idea can you express today?",
-      "spoken_reflection": "What creative idea can you express today? Take a pause and think about it."
-    },
-    {
       "date": "2026-11-20",
       "power_focus": "Bold decision-making",
       "power_color": "Gold",
@@ -99,6 +89,16 @@
       "spoken_sharp_line": "Taking the time to understand your past will feel better than diving into new commitments right now.",
       "reflection_question": "What lesson from your past needs your attention?",
       "spoken_reflection": "What lesson from your past needs your attention? Take a pause and think about it."
+    },
+    {
+      "date": "2026-11-29",
+      "power_focus": "Creative self-expression",
+      "power_color": "Rust",
+      "sharp_do": "Share your creative ideas.",
+      "sharp_dont": "Hold back your artistic flair.",
+      "spoken_sharp_line": "Expressing your creativity today will feel more fulfilling than keeping it under wraps.",
+      "reflection_question": "What creative project have you been avoiding?",
+      "spoken_reflection": "What creative project have you been avoiding? Take a pause and think about it."
     }
   ]
 }
