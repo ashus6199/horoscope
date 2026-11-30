@@ -1,16 +1,6 @@
 {
   "sagittarius": [
     {
-      "date": "2026-11-20",
-      "power_focus": "Bold decision-making",
-      "power_color": "Gold",
-      "sharp_do": "Finalize plans you've been considering.",
-      "sharp_dont": "Avoid overthinking new ventures.",
-      "spoken_sharp_line": "Finalizing plans today will feel more rewarding than starting something new and uncertain.",
-      "reflection_question": "What bold decision are you ready to make?",
-      "spoken_reflection": "Take a moment to think about this: What bold decision are you ready to make? Let it simmer."
-    },
-    {
       "date": "2026-11-21",
       "power_focus": "Drive and determination",
       "power_color": "Scarlet",
@@ -99,6 +89,16 @@
       "spoken_sharp_line": "Expressing your creativity today will feel more fulfilling than keeping it under wraps.",
       "reflection_question": "What creative project have you been avoiding?",
       "spoken_reflection": "What creative project have you been avoiding? Take a pause and think about it."
+    },
+    {
+      "date": "2026-11-30",
+      "power_focus": "Boosting creative energy",
+      "power_color": "Crimson",
+      "sharp_do": "Engage in a creative project.",
+      "sharp_dont": "Hold back your ideas.",
+      "spoken_sharp_line": "Engaging in creative endeavors will feel more fulfilling than keeping your ideas to yourself.",
+      "reflection_question": "What creative idea have you been holding back?",
+      "spoken_reflection": "Think about this: What creative idea have you been holding back? Take a pause and think about it."
     }
   ]
 }
