@@ -1,16 +1,6 @@
 {
   "sagittarius": [
     {
-      "date": "2026-11-21",
-      "power_focus": "Drive and determination",
-      "power_color": "Scarlet",
-      "sharp_do": "Finish what you've started.",
-      "sharp_dont": "Avoid initiating new projects.",
-      "spoken_sharp_line": "Wrapping up current tasks will feel more satisfying than starting something fresh today.",
-      "reflection_question": "What project do you want to complete today?",
-      "spoken_reflection": "What project do you want to complete today? Take a pause and think about it."
-    },
-    {
       "date": "2026-11-22",
       "power_focus": "Taking action on plans",
       "power_color": "Burnt orange",
@@ -99,6 +89,16 @@
       "spoken_sharp_line": "Engaging in creative endeavors will feel more fulfilling than keeping your ideas to yourself.",
       "reflection_question": "What creative idea have you been holding back?",
       "spoken_reflection": "Think about this: What creative idea have you been holding back? Take a pause and think about it."
+    },
+    {
+      "date": "2026-12-01",
+      "power_focus": "Grounding into routine tasks",
+      "power_color": "Amber",
+      "sharp_do": "Focus on organizing your space.",
+      "sharp_dont": "Avoid jumping into new projects.",
+      "spoken_sharp_line": "Finishing up tasks around your space will feel much better than starting something new right now.",
+      "reflection_question": "What routine task have you been postponing?",
+      "spoken_reflection": "What routine task have you been postponing? Take a pause and think about it."
     }
   ]
 }
