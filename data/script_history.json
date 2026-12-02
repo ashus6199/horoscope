@@ -1,16 +1,6 @@
 {
   "sagittarius": [
     {
-      "date": "2026-11-22",
-      "power_focus": "Taking action on plans",
-      "power_color": "Burnt orange",
-      "sharp_do": "Take action on plans.",
-      "sharp_dont": "Avoid starting new projects.",
-      "spoken_sharp_line": "Taking action on plans will feel more satisfying than starting something new right now.",
-      "reflection_question": "What plans are you ready to take action on?",
-      "spoken_reflection": "What plans are you ready to take action on? Take a pause and think about it."
-    },
-    {
       "date": "2026-11-23",
       "power_focus": "Emotional grounding",
       "power_color": "Rust",
@@ -99,6 +89,16 @@
       "spoken_sharp_line": "Finishing up tasks around your space will feel much better than starting something new right now.",
       "reflection_question": "What routine task have you been postponing?",
       "spoken_reflection": "What routine task have you been postponing? Take a pause and think about it."
+    },
+    {
+      "date": "2026-12-02",
+      "power_focus": "Prioritize your partnerships.",
+      "power_color": "Gold",
+      "sharp_do": "Strengthen a current relationship.",
+      "sharp_dont": "Start any new partnerships.",
+      "spoken_sharp_line": "Connecting with someone you trust will feel more rewarding than pursuing new connections right now.",
+      "reflection_question": "Which relationship needs your attention today?",
+      "spoken_reflection": "Consider this: Which relationship needs your attention today? Take a pause and think about it."
     }
   ]
 }
