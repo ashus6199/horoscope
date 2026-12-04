@@ -1,16 +1,6 @@
 {
   "sagittarius": [
     {
-      "date": "2026-11-23",
-      "power_focus": "Emotional grounding",
-      "power_color": "Rust",
-      "sharp_do": "Reflect on your priorities today.",
-      "sharp_dont": "Avoid jumping into new commitments.",
-      "spoken_sharp_line": "Finishing up what\u2019s already in motion will feel more satisfying than starting something new right now.",
-      "reflection_question": "What emotional anchors do you need to establish?",
-      "spoken_reflection": "What emotional anchors do you need to establish? Take a pause and think about it."
-    },
-    {
       "date": "2026-11-24",
       "power_focus": "Nurturing your values",
       "power_color": "Crimson",
@@ -99,6 +89,16 @@
       "spoken_sharp_line": "Connecting with someone you trust will feel more rewarding than pursuing new connections right now.",
       "reflection_question": "Which relationship needs your attention today?",
       "spoken_reflection": "Consider this: Which relationship needs your attention today? Take a pause and think about it."
+    },
+    {
+      "date": "2026-12-04",
+      "power_focus": "Finding balance in relationships",
+      "power_color": "Scarlet",
+      "sharp_do": "Balance your opinions with others.",
+      "sharp_dont": "Avoid pushing your views too strongly.",
+      "spoken_sharp_line": "Finding common ground will feel better than insisting on your own perspective today.",
+      "reflection_question": "How can you create more balance today?",
+      "spoken_reflection": "How can you create more balance today? Take a pause and think about it."
     }
   ]
 }
