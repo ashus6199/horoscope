@@ -1,16 +1,6 @@
 {
   "sagittarius": [
     {
-      "date": "2026-11-24",
-      "power_focus": "Nurturing your values",
-      "power_color": "Crimson",
-      "sharp_do": "Ground into your core values",
-      "sharp_dont": "Avoid rushing new commitments",
-      "spoken_sharp_line": "Finding clarity in your values will feel more fulfilling than jumping into new commitments today.",
-      "reflection_question": "What values do you want to prioritize today?",
-      "spoken_reflection": "Take a moment to ponder, what values do you want to prioritize today? Think about it."
-    },
-    {
       "date": "2026-11-25",
       "power_focus": "Emotional release",
       "power_color": "Amber",
@@ -99,6 +89,16 @@
       "spoken_sharp_line": "Finding common ground will feel better than insisting on your own perspective today.",
       "reflection_question": "How can you create more balance today?",
       "spoken_reflection": "How can you create more balance today? Take a pause and think about it."
+    },
+    {
+      "date": "2026-12-05",
+      "power_focus": "Emotional clarity and truth.",
+      "power_color": "Burnt orange",
+      "sharp_do": "Reflect on your emotional needs.",
+      "sharp_dont": "Avoid brushing off your feelings.",
+      "spoken_sharp_line": "Taking time to reflect will feel better than avoiding what\u2019s underneath the surface.",
+      "reflection_question": "What truth are you ready to face today?",
+      "spoken_reflection": "Think about this: What truth are you ready to face today? Take a pause and think about it."
     }
   ]
 }
