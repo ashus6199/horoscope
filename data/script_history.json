@@ -1,16 +1,6 @@
 {
   "sagittarius": [
     {
-      "date": "2026-11-25",
-      "power_focus": "Emotional release",
-      "power_color": "Amber",
-      "sharp_do": "Express what\u2019s been building inside.",
-      "sharp_dont": "Ignore your emotional needs.",
-      "spoken_sharp_line": "Allowing your feelings to flow will feel more satisfying than keeping them bottled up.",
-      "reflection_question": "What emotions are you ready to release?",
-      "spoken_reflection": "What emotions are you ready to release? Take a pause and think about it."
-    },
-    {
       "date": "2026-11-26",
       "power_focus": "Releasing old patterns",
       "power_color": "Gold",
@@ -99,6 +89,16 @@
       "spoken_sharp_line": "Taking time to reflect will feel better than avoiding what\u2019s underneath the surface.",
       "reflection_question": "What truth are you ready to face today?",
       "spoken_reflection": "Think about this: What truth are you ready to face today? Take a pause and think about it."
+    },
+    {
+      "date": "2026-12-06",
+      "power_focus": "Releasing old patterns",
+      "power_color": "Ruby",
+      "sharp_do": "Finish a lingering commitment.",
+      "sharp_dont": "Start something brand new.",
+      "spoken_sharp_line": "Wrapping up loose ends will feel much more fulfilling than diving into new projects today.",
+      "reflection_question": "What old habits are you ready to release?",
+      "spoken_reflection": "What old habits are you ready to release? Take a pause and think about it."
     }
   ]
 }
