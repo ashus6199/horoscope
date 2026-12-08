@@ -1,16 +1,6 @@
 {
   "sagittarius": [
     {
-      "date": "2026-11-27",
-      "power_focus": "Emotional clarity",
-      "power_color": "Scarlet",
-      "sharp_do": "Finish up existing projects.",
-      "sharp_dont": "Start new ones today.",
-      "spoken_sharp_line": "Wrapping up what's already in motion will feel much more rewarding than diving into new beginnings right now.",
-      "reflection_question": "What lingering tasks need your attention?",
-      "spoken_reflection": "What lingering tasks need your attention? Take a pause and think about it."
-    },
-    {
       "date": "2026-11-28",
       "power_focus": "Emotional introspection",
       "power_color": "Burnt orange",
@@ -99,6 +89,16 @@
       "spoken_sharp_line": "Focusing on what you wish to manifest will feel more fulfilling than getting sidetracked today.",
       "reflection_question": "What intentions do you want to set for the New Moon?",
       "spoken_reflection": "What intentions do you want to set for the New Moon? Take a pause and think about it."
+    },
+    {
+      "date": "2026-12-08",
+      "power_focus": "Manifesting new intentions",
+      "power_color": "Warm Coral",
+      "sharp_do": "Focus on what you truly desire",
+      "sharp_dont": "Avoid overthinking your next steps",
+      "spoken_sharp_line": "Expressing what you want will feel more empowering than getting lost in uncertainties.",
+      "reflection_question": "What new intention will you set today?",
+      "spoken_reflection": "What new intention will you set today? Take a pause and think about it."
     }
   ]
 }
