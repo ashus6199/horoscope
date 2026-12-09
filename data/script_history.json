@@ -1,16 +1,6 @@
 {
   "sagittarius": [
     {
-      "date": "2026-11-28",
-      "power_focus": "Emotional introspection",
-      "power_color": "Burnt orange",
-      "sharp_do": "Reflect on past experiences.",
-      "sharp_dont": "Avoid rushing into new commitments.",
-      "spoken_sharp_line": "Taking the time to understand your past will feel better than diving into new commitments right now.",
-      "reflection_question": "What lesson from your past needs your attention?",
-      "spoken_reflection": "What lesson from your past needs your attention? Take a pause and think about it."
-    },
-    {
       "date": "2026-11-29",
       "power_focus": "Creative self-expression",
       "power_color": "Rust",
@@ -99,6 +89,16 @@
       "spoken_sharp_line": "Expressing what you want will feel more empowering than getting lost in uncertainties.",
       "reflection_question": "What new intention will you set today?",
       "spoken_reflection": "What new intention will you set today? Take a pause and think about it."
+    },
+    {
+      "date": "2026-12-09",
+      "power_focus": "Embrace fresh beginnings",
+      "power_color": "Gold",
+      "sharp_do": "Focus on starting something exciting.",
+      "sharp_dont": "Avoid dwelling on past disappointments.",
+      "spoken_sharp_line": "Starting something exciting will energize you more than getting stuck in the past.",
+      "reflection_question": "What new adventure are you ready to embark on?",
+      "spoken_reflection": "What new adventure are you ready to embark on? Take a pause and think about it."
     }
   ]
 }
