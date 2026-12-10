@@ -1,16 +1,6 @@
 {
   "sagittarius": [
     {
-      "date": "2026-11-29",
-      "power_focus": "Creative self-expression",
-      "power_color": "Rust",
-      "sharp_do": "Share your creative ideas.",
-      "sharp_dont": "Hold back your artistic flair.",
-      "spoken_sharp_line": "Expressing your creativity today will feel more fulfilling than keeping it under wraps.",
-      "reflection_question": "What creative project have you been avoiding?",
-      "spoken_reflection": "What creative project have you been avoiding? Take a pause and think about it."
-    },
-    {
       "date": "2026-11-30",
       "power_focus": "Boosting creative energy",
       "power_color": "Crimson",
@@ -99,6 +89,16 @@
       "spoken_sharp_line": "Starting something exciting will energize you more than getting stuck in the past.",
       "reflection_question": "What new adventure are you ready to embark on?",
       "spoken_reflection": "What new adventure are you ready to embark on? Take a pause and think about it."
+    },
+    {
+      "date": "2026-12-10",
+      "power_focus": "Grounding into priorities",
+      "power_color": "Scarlet",
+      "sharp_do": "Focus on completing tasks",
+      "sharp_dont": "Avoid starting new projects",
+      "spoken_sharp_line": "Finishing up tasks will feel more rewarding than beginning something new right now.",
+      "reflection_question": "What commitment can you complete today?",
+      "spoken_reflection": "Think about this: What commitment can you complete today? Take a pause and think about it."
     }
   ]
 }
