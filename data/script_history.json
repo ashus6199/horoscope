@@ -1,16 +1,6 @@
 {
   "sagittarius": [
     {
-      "date": "2026-11-30",
-      "power_focus": "Boosting creative energy",
-      "power_color": "Crimson",
-      "sharp_do": "Engage in a creative project.",
-      "sharp_dont": "Hold back your ideas.",
-      "spoken_sharp_line": "Engaging in creative endeavors will feel more fulfilling than keeping your ideas to yourself.",
-      "reflection_question": "What creative idea have you been holding back?",
-      "spoken_reflection": "Think about this: What creative idea have you been holding back? Take a pause and think about it."
-    },
-    {
       "date": "2026-12-01",
       "power_focus": "Grounding into routine tasks",
       "power_color": "Amber",
@@ -99,6 +89,16 @@
       "spoken_sharp_line": "Finishing up tasks will feel more rewarding than beginning something new right now.",
       "reflection_question": "What commitment can you complete today?",
       "spoken_reflection": "Think about this: What commitment can you complete today? Take a pause and think about it."
+    },
+    {
+      "date": "2026-12-11",
+      "power_focus": "Grounding in intentions",
+      "power_color": "Amber",
+      "sharp_do": "Finish tasks that matter to you.",
+      "sharp_dont": "Avoid starting new projects.",
+      "spoken_sharp_line": "Finishing what\u2019s important today will be more rewarding than embarking on something new.",
+      "reflection_question": "What intentions do you want to solidify?",
+      "spoken_reflection": "What intentions do you want to solidify? Take a pause and think about it."
     }
   ]
 }
