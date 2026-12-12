@@ -1,16 +1,6 @@
 {
   "sagittarius": [
     {
-      "date": "2026-12-01",
-      "power_focus": "Grounding into routine tasks",
-      "power_color": "Amber",
-      "sharp_do": "Focus on organizing your space.",
-      "sharp_dont": "Avoid jumping into new projects.",
-      "spoken_sharp_line": "Finishing up tasks around your space will feel much better than starting something new right now.",
-      "reflection_question": "What routine task have you been postponing?",
-      "spoken_reflection": "What routine task have you been postponing? Take a pause and think about it."
-    },
-    {
       "date": "2026-12-02",
       "power_focus": "Prioritize your partnerships.",
       "power_color": "Gold",
@@ -99,6 +89,16 @@
       "spoken_sharp_line": "Finishing what\u2019s important today will be more rewarding than embarking on something new.",
       "reflection_question": "What intentions do you want to solidify?",
       "spoken_reflection": "What intentions do you want to solidify? Take a pause and think about it."
+    },
+    {
+      "date": "2026-12-12",
+      "power_focus": "Prioritize practical tasks",
+      "power_color": "Rust",
+      "sharp_do": "Take time to organize your space",
+      "sharp_dont": "Avoid starting new projects",
+      "spoken_sharp_line": "Finishing up ongoing tasks will feel more satisfying than diving into something new right now.",
+      "reflection_question": "What practical task have you been putting off?",
+      "spoken_reflection": "What practical task have you been putting off? Take a pause and think about it."
     }
   ]
 }
