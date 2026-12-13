@@ -1,16 +1,6 @@
 {
   "sagittarius": [
     {
-      "date": "2026-12-02",
-      "power_focus": "Prioritize your partnerships.",
-      "power_color": "Gold",
-      "sharp_do": "Strengthen a current relationship.",
-      "sharp_dont": "Start any new partnerships.",
-      "spoken_sharp_line": "Connecting with someone you trust will feel more rewarding than pursuing new connections right now.",
-      "reflection_question": "Which relationship needs your attention today?",
-      "spoken_reflection": "Consider this: Which relationship needs your attention today? Take a pause and think about it."
-    },
-    {
       "date": "2026-12-04",
       "power_focus": "Finding balance in relationships",
       "power_color": "Scarlet",
@@ -99,6 +89,16 @@
       "spoken_sharp_line": "Finishing up ongoing tasks will feel more satisfying than diving into something new right now.",
       "reflection_question": "What practical task have you been putting off?",
       "spoken_reflection": "What practical task have you been putting off? Take a pause and think about it."
+    },
+    {
+      "date": "2026-12-13",
+      "power_focus": "Exploring new ideas",
+      "power_color": "Crimson",
+      "sharp_do": "Share your innovative thoughts.",
+      "sharp_dont": "Hold back your unique ideas.",
+      "spoken_sharp_line": "Sharing your innovative thoughts will feel more rewarding than holding back your unique ideas today.",
+      "reflection_question": "What new ideas are you excited to share?",
+      "spoken_reflection": "What new ideas are you excited to share? Take a pause and think about it."
     }
   ]
 }
