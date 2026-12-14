@@ -1,16 +1,6 @@
 {
   "sagittarius": [
     {
-      "date": "2026-12-04",
-      "power_focus": "Finding balance in relationships",
-      "power_color": "Scarlet",
-      "sharp_do": "Balance your opinions with others.",
-      "sharp_dont": "Avoid pushing your views too strongly.",
-      "spoken_sharp_line": "Finding common ground will feel better than insisting on your own perspective today.",
-      "reflection_question": "How can you create more balance today?",
-      "spoken_reflection": "How can you create more balance today? Take a pause and think about it."
-    },
-    {
       "date": "2026-12-05",
       "power_focus": "Emotional clarity and truth.",
       "power_color": "Burnt orange",
@@ -99,6 +89,16 @@
       "spoken_sharp_line": "Sharing your innovative thoughts will feel more rewarding than holding back your unique ideas today.",
       "reflection_question": "What new ideas are you excited to share?",
       "spoken_reflection": "What new ideas are you excited to share? Take a pause and think about it."
+    },
+    {
+      "date": "2026-12-14",
+      "power_focus": "Embrace collaborative insights.",
+      "power_color": "Burnt orange",
+      "sharp_do": "Connect with like-minded friends.",
+      "sharp_dont": "Shy away from group discussions.",
+      "spoken_sharp_line": "Connecting with others today will feel more fulfilling than working in isolation.",
+      "reflection_question": "What insights can you share with others?",
+      "spoken_reflection": "What insights can you share with others? Take a pause and think about it."
     }
   ]
 }
