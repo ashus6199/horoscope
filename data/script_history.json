@@ -1,16 +1,6 @@
 {
   "sagittarius": [
     {
-      "date": "2026-12-06",
-      "power_focus": "Releasing old patterns",
-      "power_color": "Ruby",
-      "sharp_do": "Finish a lingering commitment.",
-      "sharp_dont": "Start something brand new.",
-      "spoken_sharp_line": "Wrapping up loose ends will feel much more fulfilling than diving into new projects today.",
-      "reflection_question": "What old habits are you ready to release?",
-      "spoken_reflection": "What old habits are you ready to release? Take a pause and think about it."
-    },
-    {
       "date": "2026-12-07",
       "power_focus": "Emotional preparation",
       "power_color": "Crimson",
@@ -99,6 +89,16 @@
       "spoken_sharp_line": "Taking time to reflect on your feelings will feel more rewarding than ignoring them today.",
       "reflection_question": "What emotions have you been avoiding?",
       "spoken_reflection": "What emotions have you been avoiding? Take a pause and think about it."
+    },
+    {
+      "date": "2026-12-16",
+      "power_focus": "Emotional clarity",
+      "power_color": "Scarlet",
+      "sharp_do": "Trust your instincts today.",
+      "sharp_dont": "Avoid overthinking decisions.",
+      "spoken_sharp_line": "Trusting your instincts will likely feel more rewarding than getting stuck in analysis paralysis.",
+      "reflection_question": "What intuitive feeling have you been ignoring?",
+      "spoken_reflection": "What intuitive feeling have you been ignoring? Take a pause and think about it."
     }
   ]
 }
