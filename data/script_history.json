@@ -1,16 +1,6 @@
 {
   "sagittarius": [
     {
-      "date": "2026-12-07",
-      "power_focus": "Emotional preparation",
-      "power_color": "Crimson",
-      "sharp_do": "Identify what you want to manifest.",
-      "sharp_dont": "Avoid getting caught up in distractions.",
-      "spoken_sharp_line": "Focusing on what you wish to manifest will feel more fulfilling than getting sidetracked today.",
-      "reflection_question": "What intentions do you want to set for the New Moon?",
-      "spoken_reflection": "What intentions do you want to set for the New Moon? Take a pause and think about it."
-    },
-    {
       "date": "2026-12-08",
       "power_focus": "Manifesting new intentions",
       "power_color": "Warm Coral",
@@ -99,6 +89,16 @@
       "spoken_sharp_line": "Trusting your instincts will likely feel more rewarding than getting stuck in analysis paralysis.",
       "reflection_question": "What intuitive feeling have you been ignoring?",
       "spoken_reflection": "What intuitive feeling have you been ignoring? Take a pause and think about it."
+    },
+    {
+      "date": "2026-12-17",
+      "power_focus": "Emotional grounding",
+      "power_color": "Amber",
+      "sharp_do": "Finish emotional projects you've started.",
+      "sharp_dont": "Avoid starting new emotional discussions.",
+      "spoken_sharp_line": "Finishing emotional projects will feel more fulfilling than diving into new discussions right now.",
+      "reflection_question": "What emotional project needs your attention?",
+      "spoken_reflection": "What emotional project needs your attention? Take a pause and think about it."
     }
   ]
 }
