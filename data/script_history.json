@@ -1,16 +1,6 @@
 {
   "sagittarius": [
     {
-      "date": "2026-12-08",
-      "power_focus": "Manifesting new intentions",
-      "power_color": "Warm Coral",
-      "sharp_do": "Focus on what you truly desire",
-      "sharp_dont": "Avoid overthinking your next steps",
-      "spoken_sharp_line": "Expressing what you want will feel more empowering than getting lost in uncertainties.",
-      "reflection_question": "What new intention will you set today?",
-      "spoken_reflection": "What new intention will you set today? Take a pause and think about it."
-    },
-    {
       "date": "2026-12-09",
       "power_focus": "Embrace fresh beginnings",
       "power_color": "Gold",
@@ -99,6 +89,16 @@
       "spoken_sharp_line": "Finishing emotional projects will feel more fulfilling than diving into new discussions right now.",
       "reflection_question": "What emotional project needs your attention?",
       "spoken_reflection": "What emotional project needs your attention? Take a pause and think about it."
+    },
+    {
+      "date": "2026-12-18",
+      "power_focus": "Channel your passion.",
+      "power_color": "Rust",
+      "sharp_do": "Lean into your creative projects.",
+      "sharp_dont": "Avoid starting new commitments.",
+      "spoken_sharp_line": "Focusing on what you\u2019re already passionate about will feel more rewarding than taking on something new.",
+      "reflection_question": "What passion project have you put on hold?",
+      "spoken_reflection": "What passion project have you put on hold? Take a pause and think about it."
     }
   ]
 }
