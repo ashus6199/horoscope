@@ -1,16 +1,6 @@
 {
   "sagittarius": [
     {
-      "date": "2026-12-09",
-      "power_focus": "Embrace fresh beginnings",
-      "power_color": "Gold",
-      "sharp_do": "Focus on starting something exciting.",
-      "sharp_dont": "Avoid dwelling on past disappointments.",
-      "spoken_sharp_line": "Starting something exciting will energize you more than getting stuck in the past.",
-      "reflection_question": "What new adventure are you ready to embark on?",
-      "spoken_reflection": "What new adventure are you ready to embark on? Take a pause and think about it."
-    },
-    {
       "date": "2026-12-10",
       "power_focus": "Grounding into priorities",
       "power_color": "Scarlet",
@@ -99,6 +89,16 @@
       "spoken_sharp_line": "Focusing on what you\u2019re already passionate about will feel more rewarding than taking on something new.",
       "reflection_question": "What passion project have you put on hold?",
       "spoken_reflection": "What passion project have you put on hold? Take a pause and think about it."
+    },
+    {
+      "date": "2026-12-19",
+      "power_focus": "Confidence in decision-making",
+      "power_color": "Crimson",
+      "sharp_do": "Trust your instincts on decisions.",
+      "sharp_dont": "Avoid overthinking your next move.",
+      "spoken_sharp_line": "Trusting your instincts on decisions will feel better than overthinking your next move.",
+      "reflection_question": "What decision are you hesitating to make?",
+      "spoken_reflection": "Take a moment to think about this: What decision are you hesitating to make? Really consider it."
     }
   ]
 }
