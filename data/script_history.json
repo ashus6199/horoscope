@@ -1,16 +1,6 @@
 {
   "sagittarius": [
     {
-      "date": "2026-12-11",
-      "power_focus": "Grounding in intentions",
-      "power_color": "Amber",
-      "sharp_do": "Finish tasks that matter to you.",
-      "sharp_dont": "Avoid starting new projects.",
-      "spoken_sharp_line": "Finishing what\u2019s important today will be more rewarding than embarking on something new.",
-      "reflection_question": "What intentions do you want to solidify?",
-      "spoken_reflection": "What intentions do you want to solidify? Take a pause and think about it."
-    },
-    {
       "date": "2026-12-12",
       "power_focus": "Prioritize practical tasks",
       "power_color": "Rust",
@@ -99,6 +89,16 @@
       "spoken_sharp_line": "Sticking to what you know today will feel more fulfilling than embracing the unknown.",
       "reflection_question": "What small routine helps you feel stable?",
       "spoken_reflection": "Think about this: What small routine helps you feel stable? Take a pause and think about it."
+    },
+    {
+      "date": "2026-12-21",
+      "power_focus": "Emotional release",
+      "power_color": "Gold",
+      "sharp_do": "Prioritize emotional conversations today.",
+      "sharp_dont": "Avoid shutting down or ignoring feelings.",
+      "spoken_sharp_line": "Engaging in honest emotional exchanges will feel more rewarding than retreating into silence.",
+      "reflection_question": "What emotion do you need to express today?",
+      "spoken_reflection": "What emotion do you need to express today? Take a pause and think about it."
     }
   ]
 }
