@@ -1,16 +1,6 @@
 {
   "sagittarius": [
     {
-      "date": "2026-12-12",
-      "power_focus": "Prioritize practical tasks",
-      "power_color": "Rust",
-      "sharp_do": "Take time to organize your space",
-      "sharp_dont": "Avoid starting new projects",
-      "spoken_sharp_line": "Finishing up ongoing tasks will feel more satisfying than diving into something new right now.",
-      "reflection_question": "What practical task have you been putting off?",
-      "spoken_reflection": "What practical task have you been putting off? Take a pause and think about it."
-    },
-    {
       "date": "2026-12-13",
       "power_focus": "Exploring new ideas",
       "power_color": "Crimson",
@@ -99,6 +89,16 @@
       "spoken_sharp_line": "Engaging in honest emotional exchanges will feel more rewarding than retreating into silence.",
       "reflection_question": "What emotion do you need to express today?",
       "spoken_reflection": "What emotion do you need to express today? Take a pause and think about it."
+    },
+    {
+      "date": "2026-12-22",
+      "power_focus": "Emotional clarity",
+      "power_color": "Scarlet",
+      "sharp_do": "Express your emotions clearly.",
+      "sharp_dont": "Avoid starting new discussions.",
+      "spoken_sharp_line": "Communicating your feelings will feel better than trying to initiate fresh conversations right now.",
+      "reflection_question": "What emotions are you ready to share?",
+      "spoken_reflection": "What emotions are you ready to share? Take a pause and think about it."
     }
   ]
 }
