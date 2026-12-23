@@ -1,16 +1,6 @@
 {
   "sagittarius": [
     {
-      "date": "2026-12-13",
-      "power_focus": "Exploring new ideas",
-      "power_color": "Crimson",
-      "sharp_do": "Share your innovative thoughts.",
-      "sharp_dont": "Hold back your unique ideas.",
-      "spoken_sharp_line": "Sharing your innovative thoughts will feel more rewarding than holding back your unique ideas today.",
-      "reflection_question": "What new ideas are you excited to share?",
-      "spoken_reflection": "What new ideas are you excited to share? Take a pause and think about it."
-    },
-    {
       "date": "2026-12-14",
       "power_focus": "Embrace collaborative insights.",
       "power_color": "Burnt orange",
@@ -99,6 +89,16 @@
       "spoken_sharp_line": "Communicating your feelings will feel better than trying to initiate fresh conversations right now.",
       "reflection_question": "What emotions are you ready to share?",
       "spoken_reflection": "What emotions are you ready to share? Take a pause and think about it."
+    },
+    {
+      "date": "2026-12-23",
+      "power_focus": "Letting go of old habits",
+      "power_color": "Amber",
+      "sharp_do": "Embrace changes in your routine.",
+      "sharp_dont": "Avoid starting new commitments today.",
+      "spoken_sharp_line": "Letting go of old habits will feel more rewarding than diving into new commitments right now.",
+      "reflection_question": "What old habit are you ready to release?",
+      "spoken_reflection": "What old habit are you ready to release? Take a pause and think about it."
     }
   ]
 }
