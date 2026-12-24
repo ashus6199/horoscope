@@ -1,16 +1,6 @@
 {
   "sagittarius": [
     {
-      "date": "2026-12-14",
-      "power_focus": "Embrace collaborative insights.",
-      "power_color": "Burnt orange",
-      "sharp_do": "Connect with like-minded friends.",
-      "sharp_dont": "Shy away from group discussions.",
-      "spoken_sharp_line": "Connecting with others today will feel more fulfilling than working in isolation.",
-      "reflection_question": "What insights can you share with others?",
-      "spoken_reflection": "What insights can you share with others? Take a pause and think about it."
-    },
-    {
       "date": "2026-12-15",
       "power_focus": "Emotional exploration",
       "power_color": "Gold",
@@ -99,6 +89,16 @@
       "spoken_sharp_line": "Letting go of old habits will feel more rewarding than diving into new commitments right now.",
       "reflection_question": "What old habit are you ready to release?",
       "spoken_reflection": "What old habit are you ready to release? Take a pause and think about it."
+    },
+    {
+      "date": "2026-12-24",
+      "power_focus": "Emotional breakthroughs",
+      "power_color": "Rust",
+      "sharp_do": "Finish unfinished emotional projects.",
+      "sharp_dont": "Avoid starting new emotional conversations.",
+      "spoken_sharp_line": "Finishing something emotionally charged will feel better than trying to begin new discussions right now.",
+      "reflection_question": "What emotional connection needs closure today?",
+      "spoken_reflection": "What emotional connection needs closure today? Take a pause and think about it."
     }
   ]
 }
