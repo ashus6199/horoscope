@@ -1,16 +1,6 @@
 {
   "sagittarius": [
     {
-      "date": "2026-12-15",
-      "power_focus": "Emotional exploration",
-      "power_color": "Gold",
-      "sharp_do": "Reflect on your feelings.",
-      "sharp_dont": "Ignore your emotional needs.",
-      "spoken_sharp_line": "Taking time to reflect on your feelings will feel more rewarding than ignoring them today.",
-      "reflection_question": "What emotions have you been avoiding?",
-      "spoken_reflection": "What emotions have you been avoiding? Take a pause and think about it."
-    },
-    {
       "date": "2026-12-16",
       "power_focus": "Emotional clarity",
       "power_color": "Scarlet",
@@ -99,6 +89,16 @@
       "spoken_sharp_line": "Finishing something emotionally charged will feel better than trying to begin new discussions right now.",
       "reflection_question": "What emotional connection needs closure today?",
       "spoken_reflection": "What emotional connection needs closure today? Take a pause and think about it."
+    },
+    {
+      "date": "2026-12-25",
+      "power_focus": "Intuitive emotional release",
+      "power_color": "Crimson",
+      "sharp_do": "Reflect on past emotional lessons.",
+      "sharp_dont": "Avoid starting new emotional projects.",
+      "spoken_sharp_line": "Finishing up emotional reflections will feel more rewarding than diving into new feelings today.",
+      "reflection_question": "What emotional baggage are you ready to let go?",
+      "spoken_reflection": "Think about this: What emotional baggage are you ready to let go? Take a pause and think about it."
     }
   ]
 }
