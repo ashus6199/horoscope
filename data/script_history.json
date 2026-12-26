@@ -1,16 +1,6 @@
 {
   "sagittarius": [
     {
-      "date": "2026-12-16",
-      "power_focus": "Emotional clarity",
-      "power_color": "Scarlet",
-      "sharp_do": "Trust your instincts today.",
-      "sharp_dont": "Avoid overthinking decisions.",
-      "spoken_sharp_line": "Trusting your instincts will likely feel more rewarding than getting stuck in analysis paralysis.",
-      "reflection_question": "What intuitive feeling have you been ignoring?",
-      "spoken_reflection": "What intuitive feeling have you been ignoring? Take a pause and think about it."
-    },
-    {
       "date": "2026-12-17",
       "power_focus": "Emotional grounding",
       "power_color": "Amber",
@@ -99,6 +89,16 @@
       "spoken_sharp_line": "Finishing up emotional reflections will feel more rewarding than diving into new feelings today.",
       "reflection_question": "What emotional baggage are you ready to let go?",
       "spoken_reflection": "Think about this: What emotional baggage are you ready to let go? Take a pause and think about it."
+    },
+    {
+      "date": "2026-12-26",
+      "power_focus": "Creative self-expression",
+      "power_color": "Burnt orange",
+      "sharp_do": "Share your creative ideas openly.",
+      "sharp_dont": "Hold back from expressing yourself.",
+      "spoken_sharp_line": "Sharing your creative ideas will feel more rewarding than keeping them to yourself today.",
+      "reflection_question": "What creative expression have you been avoiding?",
+      "spoken_reflection": "What creative expression have you been avoiding? Take a pause and think about it."
     }
   ]
 }
