@@ -1,16 +1,6 @@
 {
   "sagittarius": [
     {
-      "date": "2026-12-17",
-      "power_focus": "Emotional grounding",
-      "power_color": "Amber",
-      "sharp_do": "Finish emotional projects you've started.",
-      "sharp_dont": "Avoid starting new emotional discussions.",
-      "spoken_sharp_line": "Finishing emotional projects will feel more fulfilling than diving into new discussions right now.",
-      "reflection_question": "What emotional project needs your attention?",
-      "spoken_reflection": "What emotional project needs your attention? Take a pause and think about it."
-    },
-    {
       "date": "2026-12-18",
       "power_focus": "Channel your passion.",
       "power_color": "Rust",
@@ -99,6 +89,16 @@
       "spoken_sharp_line": "Sharing your creative ideas will feel more rewarding than keeping them to yourself today.",
       "reflection_question": "What creative expression have you been avoiding?",
       "spoken_reflection": "What creative expression have you been avoiding? Take a pause and think about it."
+    },
+    {
+      "date": "2026-12-27",
+      "power_focus": "Bold self-expression",
+      "power_color": "Gold",
+      "sharp_do": "Embrace bold self-expression.",
+      "sharp_dont": "Avoid second-guessing your ideas.",
+      "spoken_sharp_line": "You\u2019ll feel more empowered by embracing your unique voice rather than holding back your thoughts.",
+      "reflection_question": "What bold idea are you ready to share?",
+      "spoken_reflection": "What bold idea are you ready to share? Take a pause and think about it."
     }
   ]
 }
