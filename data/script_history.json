@@ -1,16 +1,6 @@
 {
   "sagittarius": [
     {
-      "date": "2026-12-18",
-      "power_focus": "Channel your passion.",
-      "power_color": "Rust",
-      "sharp_do": "Lean into your creative projects.",
-      "sharp_dont": "Avoid starting new commitments.",
-      "spoken_sharp_line": "Focusing on what you\u2019re already passionate about will feel more rewarding than taking on something new.",
-      "reflection_question": "What passion project have you put on hold?",
-      "spoken_reflection": "What passion project have you put on hold? Take a pause and think about it."
-    },
-    {
       "date": "2026-12-19",
       "power_focus": "Confidence in decision-making",
       "power_color": "Crimson",
@@ -99,6 +89,16 @@
       "spoken_sharp_line": "You\u2019ll feel more empowered by embracing your unique voice rather than holding back your thoughts.",
       "reflection_question": "What bold idea are you ready to share?",
       "spoken_reflection": "What bold idea are you ready to share? Take a pause and think about it."
+    },
+    {
+      "date": "2026-12-28",
+      "power_focus": "Mental clarity and organization",
+      "power_color": "Scarlet",
+      "sharp_do": "Get organized for better clarity",
+      "sharp_dont": "Avoid starting new projects today",
+      "spoken_sharp_line": "Getting organized today will feel more fulfilling than diving into something new.",
+      "reflection_question": "What do you need to organize in your life?",
+      "spoken_reflection": "What do you need to organize in your life? Take a pause and think about it."
     }
   ]
 }
