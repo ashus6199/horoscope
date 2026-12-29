@@ -1,16 +1,6 @@
 {
   "sagittarius": [
     {
-      "date": "2026-12-19",
-      "power_focus": "Confidence in decision-making",
-      "power_color": "Crimson",
-      "sharp_do": "Trust your instincts on decisions.",
-      "sharp_dont": "Avoid overthinking your next move.",
-      "spoken_sharp_line": "Trusting your instincts on decisions will feel better than overthinking your next move.",
-      "reflection_question": "What decision are you hesitating to make?",
-      "spoken_reflection": "Take a moment to think about this: What decision are you hesitating to make? Really consider it."
-    },
-    {
       "date": "2026-12-20",
       "power_focus": "Emotional stability and grounding",
       "power_color": "Burnt orange",
@@ -99,6 +89,16 @@
       "spoken_sharp_line": "Getting organized today will feel more fulfilling than diving into something new.",
       "reflection_question": "What do you need to organize in your life?",
       "spoken_reflection": "What do you need to organize in your life? Take a pause and think about it."
+    },
+    {
+      "date": "2026-12-29",
+      "power_focus": "Practical adjustments",
+      "power_color": "Amber",
+      "sharp_do": "Refine your to-do list.",
+      "sharp_dont": "Avoid starting new projects.",
+      "spoken_sharp_line": "Finishing what\u2019s already in front of you will feel satisfying today.",
+      "reflection_question": "What needs simplification in your life?",
+      "spoken_reflection": "What needs simplification in your life? Take a pause and think about it."
     }
   ]
 }
