@@ -1,16 +1,6 @@
 {
   "sagittarius": [
     {
-      "date": "2026-12-20",
-      "power_focus": "Emotional stability and grounding",
-      "power_color": "Burnt orange",
-      "sharp_do": "Seek comfort in familiar routines.",
-      "sharp_dont": "Avoid jumping into new situations.",
-      "spoken_sharp_line": "Sticking to what you know today will feel more fulfilling than embracing the unknown.",
-      "reflection_question": "What small routine helps you feel stable?",
-      "spoken_reflection": "Think about this: What small routine helps you feel stable? Take a pause and think about it."
-    },
-    {
       "date": "2026-12-21",
       "power_focus": "Emotional release",
       "power_color": "Gold",
@@ -99,6 +89,16 @@
       "spoken_sharp_line": "Finishing what\u2019s already in front of you will feel satisfying today.",
       "reflection_question": "What needs simplification in your life?",
       "spoken_reflection": "What needs simplification in your life? Take a pause and think about it."
+    },
+    {
+      "date": "2026-12-30",
+      "power_focus": "Emotional balance and collaboration",
+      "power_color": "Rust",
+      "sharp_do": "Engage in team discussions.",
+      "sharp_dont": "Avoid pushing your own agenda.",
+      "spoken_sharp_line": "Collaborating with others will feel more rewarding than insisting on your own way today.",
+      "reflection_question": "What balance are you seeking in your relationships?",
+      "spoken_reflection": "What balance are you seeking in your relationships? Take a pause and think about it."
     }
   ]
 }
