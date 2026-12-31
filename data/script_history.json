@@ -1,16 +1,6 @@
 {
   "sagittarius": [
     {
-      "date": "2026-12-21",
-      "power_focus": "Emotional release",
-      "power_color": "Gold",
-      "sharp_do": "Prioritize emotional conversations today.",
-      "sharp_dont": "Avoid shutting down or ignoring feelings.",
-      "spoken_sharp_line": "Engaging in honest emotional exchanges will feel more rewarding than retreating into silence.",
-      "reflection_question": "What emotion do you need to express today?",
-      "spoken_reflection": "What emotion do you need to express today? Take a pause and think about it."
-    },
-    {
       "date": "2026-12-22",
       "power_focus": "Emotional clarity",
       "power_color": "Scarlet",
@@ -99,6 +89,16 @@
       "spoken_sharp_line": "Collaborating with others will feel more rewarding than insisting on your own way today.",
       "reflection_question": "What balance are you seeking in your relationships?",
       "spoken_reflection": "What balance are you seeking in your relationships? Take a pause and think about it."
+    },
+    {
+      "date": "2026-12-31",
+      "power_focus": "Social connections and harmony",
+      "power_color": "Crimson",
+      "sharp_do": "Lean into collaborative conversations.",
+      "sharp_dont": "Avoid isolating yourself today.",
+      "spoken_sharp_line": "Engaging in conversations will feel more rewarding than keeping thoughts to yourself.",
+      "reflection_question": "What relationships need your attention today?",
+      "spoken_reflection": "What relationships need your attention today? Take a pause and think about it."
     }
   ]
 }
