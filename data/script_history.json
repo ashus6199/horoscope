@@ -1,16 +1,6 @@
 {
   "sagittarius": [
     {
-      "date": "2026-12-22",
-      "power_focus": "Emotional clarity",
-      "power_color": "Scarlet",
-      "sharp_do": "Express your emotions clearly.",
-      "sharp_dont": "Avoid starting new discussions.",
-      "spoken_sharp_line": "Communicating your feelings will feel better than trying to initiate fresh conversations right now.",
-      "reflection_question": "What emotions are you ready to share?",
-      "spoken_reflection": "What emotions are you ready to share? Take a pause and think about it."
-    },
-    {
       "date": "2026-12-23",
       "power_focus": "Letting go of old habits",
       "power_color": "Amber",
@@ -99,6 +89,16 @@
       "spoken_sharp_line": "Engaging in conversations will feel more rewarding than keeping thoughts to yourself.",
       "reflection_question": "What relationships need your attention today?",
       "spoken_reflection": "What relationships need your attention today? Take a pause and think about it."
+    },
+    {
+      "date": "2027-01-01",
+      "power_focus": "Strengthening relationships",
+      "power_color": "Warm Coral",
+      "sharp_do": "Reconnect with someone important.",
+      "sharp_dont": "Avoid starting new projects.",
+      "spoken_sharp_line": "Nurturing existing connections will feel more rewarding than diving into something brand new.",
+      "reflection_question": "What connection needs your attention today?",
+      "spoken_reflection": "Think about this: What connection needs your attention today? Take a pause and think about it."
     }
   ]
 }
