@@ -1,16 +1,6 @@
 {
   "sagittarius": [
     {
-      "date": "2026-12-23",
-      "power_focus": "Letting go of old habits",
-      "power_color": "Amber",
-      "sharp_do": "Embrace changes in your routine.",
-      "sharp_dont": "Avoid starting new commitments today.",
-      "spoken_sharp_line": "Letting go of old habits will feel more rewarding than diving into new commitments right now.",
-      "reflection_question": "What old habit are you ready to release?",
-      "spoken_reflection": "What old habit are you ready to release? Take a pause and think about it."
-    },
-    {
       "date": "2026-12-24",
       "power_focus": "Emotional breakthroughs",
       "power_color": "Rust",
@@ -99,6 +89,16 @@
       "spoken_sharp_line": "Nurturing existing connections will feel more rewarding than diving into something brand new.",
       "reflection_question": "What connection needs your attention today?",
       "spoken_reflection": "Think about this: What connection needs your attention today? Take a pause and think about it."
+    },
+    {
+      "date": "2027-01-02",
+      "power_focus": "Emotional release and introspection",
+      "power_color": "Gold",
+      "sharp_do": "Finish what you started",
+      "sharp_dont": "Start new projects just yet",
+      "spoken_sharp_line": "Wrapping up existing tasks will feel more rewarding than initiating fresh ones today.",
+      "reflection_question": "What old emotions are you ready to let go of?",
+      "spoken_reflection": "Think about this: What old emotions are you ready to let go of? Take a pause and think about it."
     }
   ]
 }
